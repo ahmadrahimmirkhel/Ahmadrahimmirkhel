@@ -14,5 +14,5 @@ Dedicated and results-driven Civil and Site Engineer with extensive professional
 صفه لنکنداین: https://www.linkedin.com/in/ahmadrahimmirkhel
 صفه اکس:https://x.com/ahmadrahim1m
 صفه گتهاب : https://github.com/ahmadrahimmirkhel/Ahmadrahimmirkhel
-
-
+ گوگل سایت : 
+sites.google.com/view/engineer-ahmad-rahim-mirkhel
