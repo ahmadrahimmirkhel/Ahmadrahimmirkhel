@@ -8,11 +8,12 @@ Dedicated and results-driven Civil and Site Engineer with extensive professional
 • Construction Management & Site Supervision
 • QA/QC & Material Inspection
 • Structural Works & Technical Problem Solving
- انجنیر احمد رحیم میرخیل، مقیم شینه، کابل، افغانستان. بنیان‌گذار و رئیس اجرایی شرکت ساختمانی و مهندسی رحیم میرخیل (RMCC) |عضو انجمن انجنیران سیول امریکا (American Society of Civil Engineers – ASCE) | استرکچر دیزانر | مدیر سابق کنترل کیفیت (QC) در شرکت ساختمانی KASO Group دوبی | متخصص انجنیری سیول ،دارای سابقه فعالیت و مدیریت پروژه‌های بزرگ سیول و ساختمانی در کشورهای افغانستان، ایران و دبی (امارات متحده عربی)، متعهد به ارائه راهکارهای زیرساختی با بالاترین استانداردهای مهندسی.
+من انجنیر احمد رحیم میرخیل، مقیم شینه، کابل، افغانستان. بنیان‌گذار و رئیس اجرایی شرکت ساختمانی و مهندسی رحیم میرخیل (RMCC) |عضو انجمن انجنیران سیول امریکا (American Society of Civil Engineers – ASCE) | استرکچر دیزانر | مدیر سابق کنترل کیفیت (QC) در شرکت ساختمانی KASO Group دبی | متخصص انجنیری سیول ،دارای سابقه فعالیت و مدیریت پروژه‌های بزرگ سیول و ساختمانی در کشورهای افغانستان، ایران و دبی (امارات متحده عربی)، متعهد به ارائه راهکارهای زیرساختی با بالاترین استانداردهای مهندسی.
 ​راه‌های ارتباطی:
-• صفحه فیسبوک:www.facebook.com/ahmadrahimmirkhel1
-صفه لنکنداین: https://www.linkedin.com/in/ahmadrahimmirkhel
-صفه اکس:https://x.com/ahmadrahim1m
-صفه گتهاب : https://github.com/ahmadrahimmirkhel/Ahmadrahimmirkhel
- گوگل سایت : 
-sites.google.com/view/engineer-ahmad-rahim-mirkhel
+فیسبوک:www.facebook.com/ahmadrahimmirkhel1
+ لنکنداین: https://www.linkedin.com/in/ahmadrahimmirkhel
+ اکس:https://x.com/ahmadrahim1m
+گتهاب : https://github.com/ahmadrahimmirkhel/Ahmadrahimmirkhel
+گوگل سایت :
+https://sites.google.com/view/engineer-ahmad-rahim-mirkhel/home
+ابوت می : https://about.me/ahmadrahimmirkhel
