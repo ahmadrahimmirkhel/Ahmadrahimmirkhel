@@ -23,4 +23,4 @@ Core Competencies:
 - گوگل سایت: https://sites.google.com/view/engineer-ahmad-rahim-mirkhel/home
 - ابوت می: https://about.me/ahmadrahimmirkhel
 ## Publications & Technical Reports
-- **Practical Quality Control (QA/QC) Challenges in Reinforced Concrete Construction: Common Field Errors in Formwork, Reinforcement, and Concreting** — Eng. Ahmad Rahim Mirkhel (RMCC). DOI: [https://doi.org/10.5281/zenodo.25654867](https://doi.org/10.5281/zenodo.25654867)
+- **Practical Quality Control (QA/QC) Challenges in Reinforced Concrete Construction: Common Field Errors in Formwork, Reinforcement, and Concreting** — Eng. Ahmad Rahim Mirkhel (RMCC). DOI: [https://doi.org/10.5281/zenodo.25654867](https://doi.org/10.5281/zenodo.25654887)
