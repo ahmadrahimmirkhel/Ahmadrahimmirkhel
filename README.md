@@ -1,4 +1,4 @@
-Dedicated and results-driven Civil and Site Engineer with extensive professional and hands-on experience in managing, supervising, and executing major civil construction projects across Afghanistan, Iran, and Dubai UAE. Based in Shina, Kabul, Afghanistan, I am Eng. Ahmad Rahim Mirkhel, the Founder and CEO of Rahim Mirkhel Construction and Engineering Company (RMCC), committed to delivering high-standard infrastructure solutions.
+Dedicated and results-driven Civil and Site Engineer with extensive professional and hands-on experience in managing, supervising, and executing major civil construction projects across Afghanistan, Iran, and Dubai UAE. Based in Shina, Kabul, Afghanistan, I am Engineer Ahmad Rahim Mirkhel, the Founder and CEO of Rahim Mirkhel Construction and Engineering Company (RMCC), committed to delivering high-standard infrastructure solutions.
 
 As a structural designer and member of the American Society of Civil Engineers (ASCE), I bring strong expertise gained from international roles, including serving as a Quality Control (QC) Manager at KASO Group in Dubai.
 
